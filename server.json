@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/mte_andamento_processo-mcp",
+  "title": "MTE: Andamento Processual",
+  "description": "MTE: Andamento Processual, official-source lookup. Platform-hosted, pay per query with prepaid credi",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/mte_andamento_processo-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_mte_andamento_processo"
+    }
+  ]
+}

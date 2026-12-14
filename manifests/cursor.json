@@ -1,0 +1,8 @@
+{
+  "_comment": "Cole em .cursor/mcp.json (workspace) OU ~/.cursor/mcp.json (global). Reinicie o Cursor.",
+  "mcpServers": {
+    "mte_andamento_processo": {
+      "url": "https://api.mcp.ai/p_mte_andamento_processo"
+    }
+  }
+}
